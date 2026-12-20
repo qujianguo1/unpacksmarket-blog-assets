@@ -130,15 +130,28 @@ Related products 缺图修复 CSS（放正文内）：
 
 ---
 
-## 7. 本地文件位置（均在沙箱 /workspace/affiliate-blog/）
+## 7. 模板与文件的获取方式（重要：电脑端是空工作区）
 
-- 基础模板：`基础模板/01-商品类基础模板-Levoit-Core-300S.html`、`02-SaaS类基础模板-Shopify-vs-WooCommerce.html`
-- 标准清单：`基础模板/发布标准与检查清单.md`
-- 模板备份：`UnpacksMarket-基础模板备份-2026-12-20.zip`
-- 新文章稿：`articles/2026-12-20/`（levoit-core-400s-review.md、zendrop-review.md、对应 *-blogger.html）
-- 图片包：`Levoit-Core-400S-全部图片.zip`、`Zendrop-全部图片.zip`、`Levoit-封面上传用.zip` 等
+手机端沙箱里的 `/workspace/affiliate-blog/` 本地文件在电脑端**不存在**。所有基础模板、标准清单、交接摘要已上传到 **GitHub 公开仓库**，电脑端直接取用即可：
 
-注意：电脑端如果是新环境，这些本地文件可能不在；以本摘要规则为准，图片可从 GitHub 仓库或让用户重新上传。
+**仓库地址**：`https://github.com/qujianguo1/unpacksmarket-blog-assets`（公开，无需 token）
+
+**取模板命令**（在电脑端工作区执行）：
+```bash
+git clone --depth 1 https://github.com/qujianguo1/unpacksmarket-blog-assets.git
+# 模板在 templates/ 目录下：
+#   templates/01-商品类基础模板-Levoit-Core-300S.html
+#   templates/02-SaaS类基础模板-Shopify-vs-WooCommerce.html
+#   templates/发布标准与检查清单.md
+#   templates/项目交接摘要-发给电脑端WorkBuddy.md
+```
+
+**或者**直接用 WebFetch 读取公开 raw 链接：
+`https://raw.githubusercontent.com/qujianguo1/unpacksmarket-blog-assets/main/templates/<文件名>`
+
+- 图片素材也在这个仓库（根目录 + `articles/2026-12-20/`），做新文章时可直接引用。
+- 如果电脑端没有 git，用 WebFetch 读 raw 链接即可，同样不需要授权。
+- 以本摘要第 3、4 节的规则为准；模板只作结构参考，不要照搬示例商品文案。
 
 ---
 
